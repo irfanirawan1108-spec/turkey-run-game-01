@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — The Great Thanksgiving Escape</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2b1608;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    overflow: hidden;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    background: #f7b267;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+  }
+  #hint {
+    position: fixed; left: 0; right: 0; bottom: 10px;
+    text-align: center; color: #f9d976; font-size: 13px;
+    letter-spacing: 0.04em; opacity: 0.85; pointer-events: none;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<div id="hint">SPACE / CLICK — jump &nbsp;•&nbsp; DOWN — duck &nbsp;•&nbsp; P — pause &nbsp;•&nbsp; M — sound &nbsp;•&nbsp; R — restart</div>
+<script src="./game.js"></script>
+</body>
+</html>
